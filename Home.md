@@ -5,6 +5,10 @@ SpeakThat differs from other notification readers in its customization and user 
 
 While plenty of notification readers feature adverts or in-app purchases, SpeakThat offers all of its features for free. No ads, no paying for extra readouts, and absolutely no subscriptions. SpeakThat is open-source under the GPL-3.0 license, giving you permission to use it, modify it, and share it provided any derivatives are under the same license and its original copyright holder, Mitchell “mitchib1440” Bell, is attributed.
 
+# Functionality
+The core functionality of a notification reader is to announce incoming notifications. SpeakThat uses a synthesised voice built into Android to convert text into human speech. This happens in real-time, and the speech starts as soon as the notification has been processed.
+
+Some notifications are meant to be private, however. This is where typical notification readers fall short. They read everything given to them. SpeakThat is different. Each notification goes through over a dozen checks including app filtering, word filtering, cooldown prevention, media detection, smart rules evaluation, and privacy controls. Only notifications that pass all relevant checks are sent to the speech engine.
 
 # Editions
 SpeakThat has three different editions for each of its releases. These editions are designed to comply with the requirements enforced by various distribution channels.
@@ -18,12 +22,6 @@ SpeakThat has three different editions for each of its releases. These editions 
 ### Play
 * The Play edition of SpeakThat is functionally identical to the Store edition, the key difference being the method of donating to the project. Donations are entirely optional and SpeakThat will never lock functionality behind a paywall. While the GitHub and Store editions contain external donation links, the Play edition uses Google Play Billing services to remain in compliance with Google’s developer policy which prohibits external payments.
 * As donations-per-user can be counted this way, Play users are also able to change the colour of the SpeakThat logo on its main screen. This is purely cosmetic and makes no difference to the app’s notification-reading behaviour.
-
-
-# Functionality
-The core functionality of a notification reader is to announce incoming notifications. SpeakThat uses a synthesised voice built into Android to convert text into human speech. This happens in real-time, and the speech starts as soon as the notification has been processed.
-
-Some notifications are meant to be private, however. This is where typical notification readers fall short. They read everything given to them. SpeakThat is different. Each notification goes through over a dozen checks including app filtering, word filtering, cooldown prevention, media detection, smart rules evaluation, and privacy controls. Only notifications that pass all relevant checks are sent to the speech engine.
 
 # Acknowledgements
 
