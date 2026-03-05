@@ -1,12 +1,12 @@
-## What is SpeakThat!?
+# What is SpeakThat!?
 SpeakThat (styled as “_**SpeakThat!**_”) is an open-source Android application that reads incoming notifications out loud using Android’s text-to-speech (TTS) engine. It was designed to continue the legacy of older notification reading applications, mainly Touchless Notifications developed by [DYNA Logix](https://dynalogix.eu/) in the mid-2010s.
 
 SpeakThat differs from other notification readers in its customization and user interface. Some notifications contain information that you would rather not be made public. SpeakThat allows you to control exactly what gets read out, and when. You can decide what apps get their notifications read out, set up words that prevent readouts, enable private mode for certain notifications, add cooldown periods to prevent spam, and just about anything else you could want.
 
 While plenty of notification readers feature adverts or in-app purchases, SpeakThat offers all of its features for free. No ads, no paying for extra readouts, and absolutely no subscriptions. SpeakThat is open-source under the GPL-3.0 license, giving you permission to use it, modify it, and share it provided any derivatives are under the same license and its original copyright holder, Mitchell “mitchib1440” Bell, is attributed.
 
-## Backstory
-### Me
+# Backstory
+### About Me
 Hi! I’m Mitchell (but my friends call me Mitchi), I'm 25, and live in the West Midlands, United Kingdom. I've been on the internet for a while making videos and music, primarily on YouTube. [[Gaming](https://www.youtube.com/user/SurviveAlive333)] [[Music](https://www.youtube.com/c/oceanstream72oceanvideos)] [[Podcasts](https://www.youtube.com/@magnacast8689)] [[Misc](https://www.youtube.com/channel/UCUESoSGLtaCQ13YY4mWdMbA)] [[Vlogs](https://www.youtube.com/channel/UCS8FgBMeas0TLid5pjm8RCA)] I'm a UI designer by day, and I build robots to entertain the local kids by nightfall.
 
 I started creating SpeakThat in early July, 2025 after a colleague was showing me the latest developments in AI-accelerated programming. I was very reluctant, but decided it was time to give it a shot with a project I had wanted to do for many years.
@@ -30,7 +30,7 @@ I had a look at what was available on the market and wasn’t really all that sa
 Knowing the impending doom, I decided to make my own. I had this idea for a while, however coding is not an easy thing to get into, and this would be no easy feat. But with the help of AI-assisted coding (and a brief attempt at creating basic Android apps back in 2018), it becomes a very feasible dream. And so after a few failed versions, I'm pleased to introduce SpeakThat! The most comprehensive notification reader making use of my now 12+ years of user testing similar apps.
 
 
-## Editions
+# Editions
 SpeakThat has three different editions for each of its releases. These editions are designed to comply with the requirements enforced by various distribution channels.
 
 ### GitHub
@@ -44,12 +44,12 @@ SpeakThat has three different editions for each of its releases. These editions 
 * As donations-per-user can be counted this way, Play users are also able to change the colour of the SpeakThat logo on its main screen. This is purely cosmetic and makes no difference to the app’s notification-reading behaviour.
 
 
-## Functionality
+# Functionality
 The core functionality of a notification reader is to announce incoming notifications. SpeakThat uses a synthesised voice built into Android to convert text into human speech. This happens in real-time, and the speech starts as soon as the notification has been processed.
 
 Some notifications are meant to be private, however. This is where typical notification readers fall short. They read everything given to them. SpeakThat is different. Each notification goes through over a dozen checks including app filtering, word filtering, cooldown prevention, media detection, smart rules evaluation, and privacy controls. Only notifications that pass all relevant checks are sent to the speech engine.
 
-## Acknowledgements
+# Acknowledgements
 
 As I mentioned in the overview, SpeakThat was mostly inspired by Touchless Notifications by [DYNA Logix](https://dynalogix.eu/). Without his original app, I may have never fallen in love with notification readers and SpeakThat would simply not exist. Thank you ever so much for creating something truly ahead of its time. And I’m sorry it received such unfair punishment from Google!
 
@@ -71,7 +71,7 @@ Thanks to [HowToMen](https://www.youtube.com/@howtomen) for [featuring SpeakThat
 
 And of course, thank you to all of the contributors, of which there are far too many to list at this point. But whether you contributed translations, code, donations, or even just constructive criticism, thank you so much. You shaped SpeakThat into something that truly helps people.
 
-## Legalities
+# Legalities
 **_SpeakThat!_** is free and open-source software, released under the GNU GPL v3.0, a copyleft license that ensures modified and redistributed versions remain free and properly attributed.
 
 This license allows you to download, modify, and redistribute SpeakThat, provided that any redistributed or modified versions remain under the same license and retain the original copyright notices.
