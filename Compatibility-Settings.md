@@ -1,4 +1,3 @@
-# Compatibility Settings
 Fixes for common device-related issues. 
 
 ## Audio Output Settings
