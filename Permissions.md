@@ -9,77 +9,48 @@
 
 🟣 = GitHub release ONLY
 
-      
+---
 
-🔴 **Notification Access**
-
-* Requested on first boot. This gives SpeakThat the ability to read your notifications. Without this permission, SpeakThat cannot function.
+🔴 **Notification Access** | Requested on first boot. This gives SpeakThat the ability to read your notifications. Without this permission, SpeakThat cannot function.
 
 
-🟡 **Bluetooth Scanning**
-
-* This may be requested as part of SpeakThat’s Conditional Rules system. SpeakThat can search for Bluetooth devices and act differently based on which ones are connected.
+🟡 **Bluetooth Scanning** | This may be requested as part of SpeakThat’s Conditional Rules system. SpeakThat can search for Bluetooth devices and act differently based on which ones are connected.
 
 
-🟡 **Location**
-
-* Location permissions are required for WiFi and Bluetooth scanning on some versions of Android. SpeakThat never tracks your location! [[Source](https://developer.android.com/develop/connectivity/bluetooth/bt-permissions#declare-android11-or-lower)]
-* Background location is required if you have a WiFi automation setup in your Conditional Rules so SpeakThat can read your SSID.
+🟡 **Location** | Location permissions are required for WiFi and Bluetooth scanning on some versions of Android. SpeakThat never tracks your location! Background location is required if you have a WiFi automation setup in your Conditional Rules so SpeakThat can read your SSID. [[Source 1](https://developer.android.com/develop/connectivity/bluetooth/bt-permissions#declare-android11-or-lower)] [[Source 2](https://developer.android.com/develop/connectivity/bluetooth/ble/background)] [[Source 3](https://developer.android.com/about/versions/13/behavior-changes-13#nearby-wifi-devices-permission)]
 
 
-🟡 **WiFi Devices**
-
-* This may be requested as part of SpeakThat’s Conditional Rules system. Users may wish to enable SpeakThat only when connected to their home WiFi. This permission allows SpeakThat to enable or disable itself on certain WiFi networks.
+🟡 **WiFi Devices** | This may be requested as part of SpeakThat’s Conditional Rules system. Users may wish to enable SpeakThat only when connected to their home WiFi. This permission allows SpeakThat to enable or disable itself on certain WiFi networks.
 
 
-🟡 **Accessibility Service**
-
-* This is a completely optional feature that enables advanced user controls. If enabled in Android's Accessibility settings, it allows you to use your hardware volume buttons to pause or stop notification readouts, provides enhanced gesture recognition, improves global media control, and allows use of the "Foreground app" Condition in the Conditional Rules. SpeakThat processes all of this entirely on-device without collecting any data.
+🟡 **Accessibility Service** | This is a completely optional feature that enables advanced user controls. If enabled in Android's Accessibility settings, it allows you to use your hardware volume buttons to pause or stop notification readouts, provides enhanced gesture recognition, improves global media control, and allows use of the "Foreground app" Condition in the Conditional Rules. SpeakThat processes all of this entirely on-device without collecting any data.
 
 
-🟡 **Phone State**
-
-* Requested if you enable the "Honour Phone Calls" feature. This allows SpeakThat to detect when your phone is ringing or you are in an active call so it knows to stay quiet and not read your notifications over your conversation.
+🟡 **Phone State** | Requested if you enable the "Honour Phone Calls" feature. This allows SpeakThat to detect when your phone is ringing or you are in an active call so it knows to stay quiet and not read your notifications over your conversation.
 
 
-🟡 **Battery Optimization Exemption**
-
-* Modern Android versions are very aggressive about putting apps to sleep to save battery. SpeakThat may request to be exempt from these optimizations so it isn't killed in the background, ensuring your notifications are always read reliably.
+🟡 **Battery Optimization Exemption** | Modern Android versions are very aggressive about putting apps to sleep to save battery. SpeakThat may request to be exempt from these optimizations so it isn't killed in the background, ensuring your notifications are always read reliably.
 
 
-🟡 **Run at Startup**
-
-* Allows SpeakThat to automatically start its service in the background when you turn your phone on or reboot it.
+🟡 **Run at Startup** | Allows SpeakThat to automatically start its service in the background when you turn your phone on or reboot it.
 
 
-🟡 **Send Notifications**
-
-* SpeakThat can optionally send notifications of its own to indicate when the service is active, and/or when the app is speaking. These are both completely optional and disabled by default.
+🟡 **Send Notifications** | SpeakThat can optionally send notifications of its own to indicate when the service is active, and/or when the app is speaking. These are both completely optional and disabled by default.
 
 
-🟡 **Storage**
-
-* SpeakThat features options to export your configuration. This means if you are switching to another device, you don’t need to reconfigure SpeakThat. Simply import the configuration file and your settings, including all of your filters, will be restored.
+🟡 **Storage** | SpeakThat features options to export your configuration. This means if you are switching to another device, you don’t need to reconfigure SpeakThat. Simply import the configuration file and your settings, including all of your filters, will be restored.
 
 
-🟢 **Quick Settings**
-
-* Allows SpeakThat to add a convenient toggle switch to your Android Quick Settings drop-down menu so you can quickly pause or resume the reader.
+🟢 **Quick Settings** | Allows SpeakThat to add a convenient toggle switch to your Android Quick Settings drop-down menu so you can quickly pause or resume the reader.
 
 
-🟢 **Audio Settings**
-
-* A silent system permission that SpeakThat uses to properly manage the Text-To-Speech audio, ensuring the volume is correct and the sound goes to the right place (like your phone speaker vs. Bluetooth headphones).
+🟢 **Audio Settings** | A silent system permission that SpeakThat uses to properly manage the Text-To-Speech audio, ensuring the volume is correct and the sound goes to the right place (like your phone speaker vs. Bluetooth headphones).
 
 
-🟢 **Internet**
-
-* Currently only used for downloading network voices if you have the “Specific Voice” option in “Voice Settings” set to anything but Default.
+🟢 **Internet** | Currently only used for downloading network voices if you have the “Specific Voice” option in “Voice Settings” set to anything but Default.
 
 
-🟣 **Install Apps**
-
-* If you downloaded the app directly from its GitHub page, it will include a self-updater. This allows the app to install its own updates. You can still do this yourself if you’d prefer. Note that the self-updater uses the internet permission to check for latest versions, which of course is not the case for the variant downloaded from stores. 
+🟣 **Install Apps** | If you downloaded the app directly from its GitHub page, it will include a self-updater. This allows the app to install its own updates. You can still do this yourself if you’d prefer. Note that the self-updater uses the internet permission to check for latest versions, which of course is not the case for the variant downloaded from stores. 
 
 ---
 
