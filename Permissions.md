@@ -24,8 +24,7 @@
 🟡 **Location**
 
 * Location permissions are required for WiFi and Bluetooth scanning on some versions of Android. SpeakThat never tracks your location! [[Source](https://developer.android.com/develop/connectivity/bluetooth/bt-permissions#declare-android11-or-lower)]
-
-Background location is required if you have a WiFi automation setup in your Conditional Rules so SpeakThat can read your SSID.
+* Background location is required if you have a WiFi automation setup in your Conditional Rules so SpeakThat can read your SSID.
 
 
 🟡 **WiFi Devices**
