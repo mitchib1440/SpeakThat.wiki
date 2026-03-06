@@ -1,4 +1,3 @@
-# Behaviour Settings
 These settings relate to how SpeakThat reads your notifications, and how it acts while it is speaking.
 
 ## Notification Behaviour
@@ -18,7 +17,7 @@ Notifications will behave exactly as they would in Queue mode, but Smart allows 
 
 > ⓘ The following option will ONLY appear if Smart is selected.
 
-### Priority Apps
+#### Priority Apps
 This will only appear if your Notification Behaviour is set to Smart, and provides a text box in which you can add apps you wish to give priority to. As mentioned, these apps will always be read immediately and skip any other notifications in SpeakThat’s queue.
 
 To add an app to the priority list, type its name into the text box, select it from the list, and press Add. These apps will appear in a vertical list directly below the text box. Apps can be removed from the list by pressing the bin icon.
