@@ -27,4 +27,4 @@ So while AI-assisted programming is allowed, I ask that all contributors follow 
 * Beware of licensing conflicts. You are responsible for ensuring any AI-generated code does not violate copyright and is fully compatible with our GPL-3.0 license.
 * Leave clear code comments as much as possible. (And only in English, please!)
 * Look up and reference [Android's development documentation](https://developer.android.com/develop#core-areas) where necessary.
-* Keep SpeakThat's branding consistent. Use [Material icons](https://fonts.google.com/icons) and keep the colour schemes consistent.
+* Keep SpeakThat's current branding. Use [Material icons](https://fonts.google.com/icons) and keep the colour schemes consistent.
