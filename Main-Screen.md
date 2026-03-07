@@ -12,13 +12,13 @@ SpeakThat will display the status of its notification access. If it does not hav
 ## SpeakThat! Latest
 Information about the version of SpeakThat you are using will be displayed in a scrolling section. This will include the changelog, as well as any relevant information about the SpeakThat project. The section will reveal the entire update in a dialog box when long-pressed.
 
-> ➜ See “Configuration” for a breakdown of every category and option SpeakThat offers.
-
 ## Permission Settings
 Opens Android’s permission settings where you can grant or revoke SpeakThat’s permission to access your notifications.
 
 ## SpeakThat! Settings
 Open SpeakThat’s settings categories screen. Once open, you can find all of SpeakThat’s configuration options including its voice settings, behaviour settings, filter settings, and conditional rules.
+
+> ➜ See “Configuration” for a breakdown of every category and option SpeakThat offers.
 
 ## Notifications Read
 The bottom of the main screen displays a total count of notifications SpeakThat has read. For more statistics, see the About screen.
