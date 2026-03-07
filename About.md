@@ -1,6 +1,16 @@
-# About Screen
+The About screen provides information about SpeakThat, its current version, its developer, as well as your own statistics.
 
-## About SpeakThat!
+### Read About App
+Use SpeakThat’s text-to-speech to read the contents of the About screen. This can be stopped at any time using the same button.
+
+### Check for Updates
+Check SpeakThat’s online GitHub repository to see if a newer version of SpeakThat is available. 
+> ➜ See the [Updater](Updater) page for full details on how to update SpeakThat.
+
+---
+
+## Information
+### About SpeakThat!
 General information about what SpeakThat is, and why it’s useful.
 
 ### Key Features
