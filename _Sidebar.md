@@ -7,8 +7,8 @@
 
 ### 📱 App Screens
 * [[Main Screen|Main-Screen]]
-* [[About Screen|About-Screen]]
-* [[In-App Updater|In-App-Updater]]
+* [[About Screen|About]]
+* [[In-App Updater|Updater]]
 * [[General Settings|General-Settings]]
 * [[Voice Settings|Voice-Settings]]
 * [[Behaviour Settings|Behaviour-Settings]]
