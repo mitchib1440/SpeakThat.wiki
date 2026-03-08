@@ -6,14 +6,14 @@
 * [[SpeakThat! & AI Usage|SpeakThat!-&-AI-Usage]]
 
 ### 📱 App Screens
-* [[Main Screen|Main-Screen]]
-* [[About Screen|About]]
+* [[Main|Main-Screen]]
+* [[About|About]]
 * [[In-App Updater|Updater]]
 * [[General Settings|General-Settings]]
 * [[Voice Settings|Voice-Settings]]
 * [[Behaviour Settings|Behaviour-Settings]]
 * [[Filter Settings|Filter-Settings]]
-* [[Conditional Rules (Overview)|Conditional-Rules-(Page)]]
+* [[Conditional Rules (Page)|Conditional-Rules-(Page)]]
 * [[Compatibility Settings|Compatibility-Settings]]
 * [[Development Settings|Development-Settings]]
 
