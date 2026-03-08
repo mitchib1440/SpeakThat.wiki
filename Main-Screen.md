@@ -29,11 +29,11 @@ The bottom of the main screen displays a total count of notifications SpeakThat 
 
 ### SelfTest (First icon on the top right)
 The stethoscope icon in the top right corner of the main screen launches SpeakThat’s SelfTest feature. SpeakThat will send a notification, then detect if it received it. The result from this test is very useful for troubleshooting SpeakThat’s common faults.
-> ➜ See [[SelfTest Diagnostics]] for a full breakdown of error codes.
+> ➜ See [[SelfTest]] for a full breakdown of error codes.
 
 ### About (Second icon on the top right)
 The circled “i” in the top right corner of the main screen opens SpeakThat’s About screen. This screen tells you information about the app, its developer, and a list of statistics related to your own usage.
-> ➜ See the [[About Screen]] for more details.
+> ➜ See the [[About]] for more details.
 
 
 ## Notification History
