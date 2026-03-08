@@ -23,7 +23,7 @@ Use SpeakThat’s built-in rules system for simple, common scenarios.
 * Avoid reading while connected to certain devices
 * Read notifications from a specific app using a custom format
 
-> ➜ See “Conditional Rules Guide” for full setup instructions.
+> ➜ See “[[Conditional Rules Guide|Conditional-Rules-Guide]]” for full setup instructions.
 
 ### External Automation
 Use third-party automation apps such as MacroDroid or Tasker to control SpeakThat.
@@ -31,4 +31,4 @@ External Automation allows full control using broadcast intents and is suitable 
 
 > ⓘ External Automation requires a third-party app such as MacroDroid or Tasker. These apps are not free and are proprietary.
 
-> ➜ See “External Automation Guide” for full setup instructions.
+> ➜ See “[[External Automation Guide|External-Automation-Guide]]” for full setup instructions.
