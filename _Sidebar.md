@@ -19,7 +19,7 @@
 
 ### 🤖 Automation & Advanced
 * [[Conditional Rules Guide|Conditional-Rules-Guide]]
-* [[External Automation|External-Automation]]
+* [[External Automation|External-Automation-Guide]]
 * [[Quick Settings Tile Guide|Quick-Settings-Tile-Guide]]
 
 ### 🛠️ Troubleshooting & Dev
