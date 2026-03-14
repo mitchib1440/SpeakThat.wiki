@@ -113,18 +113,13 @@ Allows you to test your proximity threshold. Press the “Start test” button a
 ### Recalibrate wave detection
 To make Wave-to-Stop reliable, SpeakThat needs to briefly calibrate your device’s proximity sensor. This is required the first time you enable the feature, and can be repeated at any time if detection feels inconsistent. 
 
+#### Why calibration is needed
+Android devices use different types of proximity sensors, and they behave differently.
+
 * **Binary**
   * These sensors only detect two distances. They are either “covered” or “uncovered”. It cannot see anything between the two extremes. These extremes will be measured in centimetres though are unlikely to be accurate.
 * **Full-range**
   * These are usually found on high-end devices and can tell exact distances. If your device has one of these sensors, you will be able to select an exact distance at which Wave-to-Stop is activated.
-
-#### Why calibration is needed
-Android devices use different types of proximity sensors, and they behave differently.
-
-* **Binary sensors**
-  * These can only tell whether the sensor is covered or uncovered. They do not measure distance in between. 
-* **Full-range sensor**
-  * These can measure actual distance. On devices with these sensors, you can choose the distance at which Wave-to-Stop triggers.  
 
 The calibration helps SpeakThat understand how your sensor behaves. On binary sensors this mainly confirms the covered/uncovered state; on full-range sensors it helps establish usable distance limits. 
 
