@@ -41,9 +41,28 @@ Located at the bottom of the main screen, the Notification History card records 
 
 ### Recent Notifications List
 This list displays up to 15 of your most recent notifications, showing the app icon, app name, arrival time, title, and body text so you know exactly what SpeakThat read.
+Tapping on one of these notifications brings up the Filter Similar menu, which allows you to create a new filter based on the notification.
+
+Each notification can also be long-tapped to show two options.
+- Replay Original
+  - Send the original notification's title and body to your text-to-speech engine to hear how the raw notification data would sound.
+- Test Current Filters
+  - Read the notification and apply your current filtering logic, such as Word Filters and Word Swaps, to confirm it reads with correct pronunciation.
+> ⓘ "Test Current Filters" will be hidden if your speech template uses tags that rely on live notification data (like {bigtext}, {summary}, {time}, etc.). This data is not stored as part of Notification History, and the option to preview the text with your current filters is hidden to prevent inaccurate readouts.
 
 ### Filter Similar
 Tapping on any notification in the history list (or tapping its filter icon) will open the **Filter Similar** menu. This is a powerful, time-saving tool that lets you generate filters on the fly without having to type them out manually in the Filter Settings.
+
+**Original**
+The original notification's title and contents will be displayed at the top of the menu. This text can be selected using Android's native text-selection UI. Once a selection has been made, three options will appear.
+
+- Copy
+  - Copy the selection to your clipboard.
+- Create filter
+  - Open the Filter Settings screen and pre-populate the Word Filter with your selection.
+- Create swap
+  - Open the Filter Settings screen and pre-populate the Word Swap's first text box with your selection.
+
 
 Select how notifications like the one you tapped should be filtered in the future:
 
