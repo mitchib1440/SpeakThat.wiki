@@ -41,6 +41,17 @@ Only display a notification while actively reading. The notification will contai
 
 ---
 
+## Notification History
+These settings affect the display of your previous notifications on SpeakThat's main screen.
+
+### Main screen history
+Toggle on or off the the history on SpeakThat's main screen. I recommend disabling this if you are planning to take screenshots of SpeakThat to share online.
+
+### Log system blocks in history
+When enabled, SpeakThat will record background events (such as when a notification is blocked due to group summaries or duplication) and include them in the notification history. This is very helpful for troubleshooting why a notification wasn't read, but can easily flood your history.
+
+---
+
 ## Enable Toast Notifications
 Toast Notifications are the small bars of text that typically appear at the bottom of your device screen. They are temporary and typically fade away on their own after a few seconds.
 
