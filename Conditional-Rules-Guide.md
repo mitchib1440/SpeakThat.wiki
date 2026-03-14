@@ -274,6 +274,19 @@ If the rule conditions are met, this notification will be read out in full. Even
 ### Skip this notification
 If the rule conditions are met, don’t read the notification. SpeakThat will remain silent.
 
+### Override TTS Voice
+> ⓘ This only affects the current notification. It does not change your global settings.
+If the rule conditions are met, use a different text-to-speech voice instead of using the global setting. This can be helpful if you need readouts in another language for certain notifications.
+
+#### Language
+Specify a language preset built into SpeakThat.
+
+#### Show specific voice
+Allows the selection of a exact voice rather than having SpeakThat choose the best one. Useful if you want a voice with a distinct accent or tone.
+
+#### Specific Voice (Advanced)
+Shows the voices officially supported and recognised by your text-to-speech engine.
+
 ---
 
 ## Exceptions
