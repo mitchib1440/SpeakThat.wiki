@@ -207,7 +207,7 @@ Prevent certain apps from having their notifications read several times within a
 Input the name of the app you want to add a cooldown to. It will show up in a list matching your search, or you can add its package name manually if you know it. Press the Add button to add the app to the list directly underneath.
 
 ### Cooldown time
-Under each app in the list is a drop-down box where you can specify the cooldown time for that specific app. Times range from 1 second all the way up to 5 minutes.
+Under each app in the list is a button indicating its cooldown time. This can be tapped and a modal will appear allowing you to specify an exact cooldown duration. The maximum time allowed is 24 hours.
 
 You can remove apps from the list by pressing the bin icon directly to the right.
 
