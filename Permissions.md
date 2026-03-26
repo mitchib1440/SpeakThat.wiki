@@ -87,5 +87,7 @@ Below is the technical ledger of every `uses-permission` requested in the app's 
 | `BLUETOOTH_CONNECT`<br>`BLUETOOTH_SCAN` | Android 12+ requirement. Allows Bluetooth scanning for Conditional Rules without requiring Location access. |
 | `ACCESS_WIFI_STATE`<br>`CHANGE_WIFI_STATE`<br>`ACCESS_NETWORK_STATE` | Required to read the current network state and SSID to trigger WiFi-based Conditional Rules. |
 | `NEARBY_WIFI_DEVICES` | Android 13+ requirement. Allows reading the WiFi SSID without requiring Location access. |
+| `SYSTEM_ALERT_WINDOW` | Required for the Summaries feature. Summaries are optional readouts covering all active notifications with a visual overlay. |
+| `SCHEDULE_EXACT_ALARM` | Required for the Summaries, and Clock features. Both are options and need the ability to run at regular intervals. |
 | `REQUEST_INSTALL_PACKAGES` | **GitHub Build Only.** Required for the built-in app updater to prompt the package installer for new versions. |
 </details>
