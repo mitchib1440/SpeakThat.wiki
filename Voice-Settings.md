@@ -1,3 +1,23 @@
+## Voice Characteristics
+Change SpeakThat’s voice to better suit your personal preferences.
+
+### Speech rate
+Adjusts the speed of the speech.
+
+The default is 1.0. You can select a value between 0.1 and 3.0. The higher the number, the faster the speech will be.
+
+### Voice pitch
+Adjusts the pitch of the speech.
+
+The default is 1.0. You can select a value between 0.1 and 2.0. The higher the number, the higher the speech will be.
+
+### TTS volume
+Adjusts how loud the text-to-speech will be when spoken. This is a separate control from your phone’s volume buttons and will only affect SpeakThat.
+
+The default is 100%. You can select a value between 0% and 150%. The higher the number, the louder the speech will be.
+
+> ⓘ Volume boosting (any value above 100%) is only supported on some devices and may cause distortion.
+
 ## Language & Voice
 Select the language, accent, and voice that will be used by SpeakThat to read notifications.
 
