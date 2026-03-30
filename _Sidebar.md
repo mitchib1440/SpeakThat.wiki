@@ -14,6 +14,8 @@
 * [[Behaviour Settings|Behaviour-Settings]]
 * [[Filter Settings|Filter-Settings]]
 * [[Conditional Rules (Page)|Conditional-Rules-(Page)]]
+* [[Summary Settings|Summary-Settings]]
+* [[Clock Settings|Clock-Settings]]
 * [[Compatibility Settings|Compatibility-Settings]]
 * [[Development Settings|Development-Settings]]
 
