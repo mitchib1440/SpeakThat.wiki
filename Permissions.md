@@ -52,6 +52,10 @@ SpeakThat features options to export your configuration. This means if you are s
 Both the **Summaries** and **Clock** features use this permission to schedule certain events at certain times. The Summaries feature uses this permission to accurately schedule when a summary can begin, and the Clock feature uses this permission to accurately sound a verbal announcement at your chosen time period. <br>
 
 
+🟡 **Draw Over Other Apps** <br>
+This will be requested if you enable SpeakThat's **Summaries** feature. This will compile all active notifications and read them out to you, giving you a full-screen notification experience. <br>
+
+
 🟢 **Quick Settings** <br>
 Allows SpeakThat to add a convenient toggle switch to your Android Quick Settings drop-down menu so you can quickly pause or resume the reader. <br>
 
