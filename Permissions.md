@@ -48,6 +48,10 @@ SpeakThat can optionally send notifications of its own to indicate when the serv
 SpeakThat features options to export your configuration. This means if you are switching to another device, you don’t need to reconfigure SpeakThat. Simply import the configuration file and your settings, including all of your filters, will be restored. <br>
 
 
+🟡 **Alarms & Reminders** <br>
+Both the **Summaries** and **Clock** features use this permission to schedule certain events at certain times. The Summaries feature uses this permission to accurately schedule when a summary can begin, and the Clock feature uses this permission to accurately sound a verbal announcement at your chosen time period. <br>
+
+
 🟢 **Quick Settings** <br>
 Allows SpeakThat to add a convenient toggle switch to your Android Quick Settings drop-down menu so you can quickly pause or resume the reader. <br>
 
