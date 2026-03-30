@@ -99,36 +99,8 @@ Activates the feature. When SpeakThat is reading a notification, it will begin l
 
 > ⓘ The following options will ONLY be visible if Enable Wave-to-Stop is enabled.
 
-> ⚠ This section allows you to set the distance from your device that an object must be detected in order to trigger Wave-to-Stop. But please note that not all devices can detect exact distances. If yours only sees “near” or “far” and does not detect anything between them, these settings won’t make a difference for you. This is a hardware limitation and is out of SpeakThat’s control.
-
-### Proximity threshold
-Sets the distance from your device that Wave-to-Stop will be triggered.
-
 ### Wave hold time
 How long the proximity sensor must stay covered before Wave to Stop triggers.
-
-### Wave test
-Allows you to test your proximity threshold. Press the “Start test” button and bring your hand closer to the proximity sensor of your device until you see the white bar reach the marked spot. This is the distance required to trigger Wave-to-Stop.
-
-### Recalibrate wave detection
-To make Wave-to-Stop reliable, SpeakThat needs to briefly calibrate your device’s proximity sensor. This is required the first time you enable the feature, and can be repeated at any time if detection feels inconsistent. 
-
-#### Why calibration is needed
-Android devices use different types of proximity sensors, and they behave differently.
-
-* **Binary**
-  * These sensors only detect two distances. They are either “covered” or “uncovered”. It cannot see anything between the two extremes. These extremes will be measured in centimetres though are unlikely to be accurate.
-* **Full-range**
-  * These are usually found on high-end devices and can tell exact distances. If your device has one of these sensors, you will be able to select an exact distance at which Wave-to-Stop is activated.
-
-The calibration helps SpeakThat understand how your sensor behaves. On binary sensors this mainly confirms the covered/uncovered state; on full-range sensors it helps establish usable distance limits. 
-
-#### How to calibrate
-1. Tap Start calibration.
-2. Wave your hand slowly over the top-front of your device, as shown in the on-screen animation.
-3. Keep moving your hand until calibration completes.
-
-Once SpeakThat collects enough readings within a short time window, calibration will finish automatically. You can tap Recalibrate Wave Detection at any time to repeat the process.
 
 ### Timeout settings
 SpeakThat starts listening to your device’s proximity sensor when text-to-speech begins, and stops listening when text-to-speech finishes. There are cases, however, where SpeakThat may not stop listening as expected. This can be due to software glitches or app conflicts on your device.
@@ -190,6 +162,15 @@ Adds a short pause between a notification arriving and SpeakThat beginning to re
   * Waits 2 seconds before commencing readout.
 * **3 seconds**
   * Waits 3 seconds before commencing readout.
+
+---
+
+## Earcon
+Plays a short sound effect before a readout begins. This is enough to give you a soft heads-up that your device is about to start speaking, and gives you an early opportunity to stop if you need to. SpeakThat has 10 unique sounds to choose from, or you can select "None" to skip the earcon entirely.
+
+> ⓘ If you have an earcon set, SpeakThat's speech will be delayed by approximately 1 second in addition to any existing delay you set in the above section.
+
+> ⚠ Earcons are entirely reliant on your text-to-speech engine supporting them. If your engine does not have support for earcons, SpeakThat will skip the earcon and begin speaking immediately. This is not something SpeakThat can control, and you will need to ask the developers of your engine to support earcons. SpeakThat has been tested with Google's Text-to-Speech engine and cannot guarantee this feature will work with every configuration.
 
 ---
 
