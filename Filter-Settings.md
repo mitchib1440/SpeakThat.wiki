@@ -102,37 +102,6 @@ This text box can be left blank to remove web addresses and replace them with no
 
 ---
 
-## Smart Media Notification Filter
-Some apps, such as YouTube, act as media player as well as social networks. This makes them tricky to filter. If they weren’t filtered, every time they update their playback notification to let you know how long is left in the current video, SpeakThat would read it. If they are set to never be read, then all social elements will be skipped too. (Such as when someone responds to your comment)
-Smart Media Notification Filter attempts to block media notifications from being read, while still reading social and update notifications.
-
-### Enable smart media notification filtering
-Activates the feature and reveals the Filtered Media Apps list.
-
-> ⓘ The following options are only available if Enable smart media notification filtering is enabled.
-
-### Filtered media apps
-A customisable list of apps that post both media and social notifications. Apps on this list will be processed by the filter. To add an app to the list, type the name of an app in the Search apps to add to media filter textbox. Then press the Add button.
-
-### Delete
-To remove an app from the list, press the bin icon on its far right.
-
-### Advanced Options
-Displays additional options to help media filtering work more reliably.
-
-> ⓘ The following options are only available if Enable smart media notification filtering is enabled.
-
-### Exception apps
-Add apps you never want filtered, even if they look like media notifications. Add an app the the exceptions list by typing its name in the textbox, and pressing the Add button.
-
-### Important keywords
-Add words like “reply” or “comment” if you always want notifications containing those words to be read, even when they come from a media app.
-Add an app the the keywords list by typing its name in the textbox, and pressing the Add button.
-
-> ⓘ If you’re unsure, leave Important keywords empty and only add Exception apps for apps you trust to send important non-media updates. 
-
----
-
 ## Persistent/Silent Notification Filtering
 Prevent certain types of notifications from being read. This feature uses the different types of notifications assigned by Android.
 
