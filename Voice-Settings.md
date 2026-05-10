@@ -24,6 +24,10 @@ Select the language, accent, and voice that will be used by SpeakThat to read no
 ### Language preset
 Sets SpeakThat’s interface and text-to-speech language at the same time. This list consists of SpeakThat’s main supported languages. If a language isn’t listed, it hasn’t been translated.
 
+### Auto-Language
+If Android thinks a notification is in a different language, allow it to override your language selection. This only works if you're running Android 10 or higher.
+Please note that this detection is done by Android itself, not SpeakThat. Detection between languages that use the same alphabet may be inaccurate.
+
 > ⓘ You can submit translations via SpeakThat’s Weblate page. A button is listed under the Language Preset option, which takes you to SpeakThat’s official website. There you will find all of the information you need to submit translations.
 
 ### Show advanced voice options
