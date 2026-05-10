@@ -40,6 +40,13 @@ Request the app playing audio to lower its volume temporarily while SpeakThat re
 
 > ⚠ Just like Pause, Lower audio (also known as “audio ducking”) is notoriously inconsistent. SpeakThat will send an “audio focus request” to your media app. And while many official Android/Google apps (like YouTube Music) follow recommended Android audio behaviour, others (like Poweramp) are known to ignore these requests. Thus, Lower Audio will not work consistently. Your mileage will vary depending on what device and apps you use. There is nothing SpeakThat can do to change this.
 
+> ⓘ The following option will ONLY appear if Enable Legacy Duck/Pause Hacks is enabled in Compatibility Settings.
+
+#### Ducking volume
+Set the volume your audio will temporarily be lowered to during speech. The slider accepts values between 0% and 100%, this being a percentage of the original volume.
+
+> ⚠ This only affects the Manual volume control fallback mode. The system handles its own ducking volumes natively if the focus request succeeds.
+
 ### Silence
 Do not read notifications while audio is already playing.
 
