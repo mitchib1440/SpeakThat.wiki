@@ -1,3 +1,8 @@
+## Seasonal
+> ⓘ This section will only appear during the month of December.
+### Festive Mode
+When enabled, Bugdroid wears a Santa hat on SpeakThat's main screen. Happy holidays!
+
 ## Style
 > ⓘ This section will only appear if you are using the Play edition of SpeakThat and you have made a donation of any amount.
 ### Logo Style
