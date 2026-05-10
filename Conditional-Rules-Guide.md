@@ -230,6 +230,9 @@ Use a standard preset built into SpeakThat.
   * `{bigtext}`
     * The expanded notification contents.
     * For example, I heard you’re using SpeakThat! How’s it going? I’m always right here if you need any help getting set up or if you’re confused by my incredibly wordy expositions nobody asked for! Wow, these bigtext elements can be quite lengthy, can’t they? Are you bored yet? I certainly am!
+  * `{subtext}`
+    * The text displayed near the app name. This is usually empty.
+    * For example, donkeyswag2
   * `{summary}`
     * The overview that may change when several messages group together.
     * For example, 2 new messages
@@ -265,15 +268,6 @@ Use a standard preset built into SpeakThat.
 #### Speech Format
 Enter your custom speech format in the text box, and press the buttons below it to add placeholders.
 
-### Force Private
-If the rule conditions are met, this notification will be read in Private mode. This means the app name will be read, but its notification content won’t.
-
-### Override Private
-If the rule conditions are met, this notification will be read out in full. Even if your other filters would typically place this notification in Private mode, this action will override it.
-
-### Skip this notification
-If the rule conditions are met, don’t read the notification. SpeakThat will remain silent.
-
 ### Override TTS Voice
 > ⓘ This only affects the current notification. It does not change your global settings.
 If the rule conditions are met, use a different text-to-speech voice instead of using the global setting. This can be helpful if you need readouts in another language for certain notifications.
@@ -286,6 +280,48 @@ Allows the selection of a exact voice rather than having SpeakThat choose the be
 
 #### Specific Voice (Advanced)
 Shows the voices officially supported and recognised by your text-to-speech engine.
+
+### Force Private
+If the rule conditions are met, this notification will be read in Private mode. This means the app name will be read, but its notification content won’t.
+
+### Override Private
+If the rule conditions are met, this notification will be read out in full. Even if your other filters would typically place this notification in Private mode, this action will override it.
+
+### Keep Emojis
+If the rule conditions are met, this notification will retain its emojis even if "Remove Emojis" is enabled in the Filter Settings.
+
+### Override Content Cap
+If the rule conditions are met, this notification will use a different Content Cap setting than the global one you have set.
+
+#### Disabled
+Read the full notification and don’t trim its readout at all.
+
+#### Word count limit
+Restrict the readout to a set number of words. After this amount has been read, the readout will be ended.
+
+> ⓘ The following option ONLY appears if Content Cap is set to Word count limit.
+
+**Word count**
+Set the number of words SpeakThat should read. Choose from 1 word to 200 words.
+
+#### Sentence count limit
+Restrict the readout to a set number of words. After this amount has been read, the readout will be ended.
+
+> ⓘ The following option ONLY appears if Content Cap is set to Sentence count limit.
+
+**Sentence count**
+Set the number of sentences SpeakThat should read. Choose from 1 sentence to 50 sentences.
+
+#### Time limit
+Restrict the readout to a set number of seconds after the readout starts. After the readout has lasted this amount of time, the readout will be ended.
+
+> ⓘ The following option ONLY appears if Content Cap is set to Time limit.
+
+**Time limit (seconds)**
+Set the number of seconds SpeakThat will read for. Choose from 3 seconds to 300 seconds.
+
+### Skip this notification
+If the rule conditions are met, don’t read the notification. SpeakThat will remain silent.
 
 ---
 
