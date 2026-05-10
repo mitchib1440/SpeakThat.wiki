@@ -75,6 +75,18 @@ Activates the feature. When SpeakThat is reading a notification, it will begin l
 ### Shake intensity
 Sets how aggressively you will need to shake your device to stop ongoing readouts. The slider allows you to select a value between 5 (a gentle tap) and 25 (nothing short of an earthquake)
 
+### Required Shakes
+Determine the amount of shakes required to activate the feature.
+
+#### 1 Shake
+Requires the device to be shaken once
+
+#### 2 Shakes
+Requires the device to be shaken twice
+
+#### 3 Shakes
+Requires the device to be shaken thrice
+
 ### Shake test
 Allows you to test your shake intensity level. Press the “Start test” button and shake your device until you see the white bar reach the marked spot. This is the force required to activate Shake-to-Stop.
 
@@ -98,6 +110,20 @@ Stop ongoing readouts by covering the proximity sensor on your device. (Typicall
 Activates the feature. When SpeakThat is reading a notification, it will begin listening to your device’s proximity sensor. When the threshold is reached, the readout will be aborted.
 
 > ⓘ The following options will ONLY be visible if Enable Wave-to-Stop is enabled.
+
+### Required Waves
+Determine the amount of shakes required to activate the feature.
+
+#### 1 Wave
+Requires the sensor to detect one wave
+
+#### 2 Waves
+Requires the sensor to detect two waves
+
+#### 3 Waves
+Requires the sensor to detect three waves
+
+> ⓘ The following option will ONLY be visible if **1 Wave** is selected.
 
 ### Wave hold time
 How long the proximity sensor must stay covered before Wave to Stop triggers.
@@ -170,8 +196,6 @@ Plays a short sound effect before a readout begins. This is enough to give you a
 
 > ⓘ If you have an earcon set, SpeakThat's speech will be delayed by approximately 1 second in addition to any existing delay you set in the above section.
 
-> ⚠ Earcons are entirely reliant on your text-to-speech engine supporting them. If your engine does not have support for earcons, SpeakThat will skip the earcon and begin speaking immediately. This is not something SpeakThat can control, and you will need to ask the developers of your engine to support earcons. SpeakThat has been tested with Google's Text-to-Speech engine and cannot guarantee this feature will work with every configuration.
-
 ---
 
 ## Notification Cooldown
@@ -185,7 +209,7 @@ Input the name of the app you want to add a cooldown to. It will show up in a li
 ### Cooldown time
 Under each app in the list is a button indicating its cooldown time. This can be tapped and a modal will appear allowing you to specify an exact cooldown duration. The maximum time allowed is 24 hours.
 
-You can remove apps from the list by pressing the bin icon directly to the right.
+You can remove apps from the list by pressing the **bin** icon directly to the right.
 
 ---
 
@@ -218,6 +242,19 @@ Restrict the readout to a set number of seconds after the readout starts. After 
 
 #### Time limit (seconds)
 Set the number of seconds SpeakThat will read for. Choose from 3 seconds to 300 seconds.
+
+---
+
+## Skip Repeated Prefix
+Stops SpeakThat repeating the beginning of the notification (including its speech format) if the opening content hasn't changed. For example, if you receive two message from someone in quick succession, SpeakThat will skip saying that person's name for subsequent readouts.
+
+### Skip repeated notification prefixes
+Enables the feature.
+
+> ⓘ The following option ONLY appears if **Skip repeated notification prefixes** is enabled.
+
+### Prefix Memory Timeout
+Set the amount of time required for SpeakThat to forget the prefix stored in its memory, and go back to reading subsequent notifications in full.
 
 ---
 
@@ -278,6 +315,9 @@ Define how SpeakThat structures its sentences. Choose between set presets, a var
   * `{bigtext}`
     * The expanded notification contents.
     * For example, I heard you’re using SpeakThat! How’s it going? I’m always right here if you need any help getting set up or if you’re confused by my incredibly wordy expositions nobody asked for! Wow, these bigtext elements can be quite lengthy, can’t they? Are you bored yet? I certainly am!
+  * `{subtext}`
+    * The text displayed near the app name. This is usually empty.
+    * For example, donkeyswag2
   * `{summary}`
     * The overview that may change when several messages group together.
     * For example, 2 new messages
