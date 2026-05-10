@@ -40,9 +40,17 @@ This tells Android what kind of sound SpeakThat is producing so that the system 
 * **Sonification**
   * Used for UI beeps and clicks. It’s designed for very short sounds and is not ideal at all for spoken words. Not recommended for SpeakThat.
 
+### Don't Use Speaker
+Prevent SpeakThat from reading via your phone's in-built speakers.
+
 ---
 
-## Experimental Features
+## Bluetooth Phone Call Simulation
+Open a dialog box and select your Bluetooth device. When reading a notification through this device, SpeakThat will simulate a phone call. This helps certain devices prioritize SpeakThat's voice.
+
+---
+
+## Audio Ducking Compatibility
 Experimental functions and features that may improve your experience, but are not encourage in Android’s official documentation and too “hacky” to be considered real SpeakThat features.
 
 ### Disable Media Behaviour Fallback
@@ -51,12 +59,7 @@ SpeakThat’s Media Behaviour for lowering audio can fail on some devices. This 
 ### Enable Legacy Duck/Pause Hacks
 > ⓘ This option is only applicable if your Media Behaviour is set to Lower Audio.
 
-This option forces SpeakThat to use its original audio ducking methods from before version 1.6.0. This version replaced SpeakThat’s ducking logic with a more universally accepted system across Android devices, with the drawback of it not working as well for some music players. This switch re-enables SpeakThat’s original ducking method. On some devices, this will work better than the official method. On other devices, it won’t work at all. Unfortunately, Android’s audio stack is full of complexities out of my control, so features like this will entirely depend on what device you use.
-
-### Ducking volume
-Set the volume your audio will temporarily be lowered to during speech. The slider accepts values between 0% and 100%, this being a percentage of the original volume.
-
-> ⚠ This only affects the Manual volume control fallback mode. The system handles its own ducking volumes natively if the focus request succeeds.
+This option forces SpeakThat to use its original audio ducking methods from before version 1.6.0. This version replaced SpeakThat’s ducking logic with a more universally accepted system across Android devices, with the drawback of it not working as well for some music players. This switch re-enables SpeakThat’s original ducking method. On some devices, this will work better than the official method. On other devices, it won’t work at all. Unfortunately, Android’s audio stack is full of complexities out of my control, so features like this will entirely depend on what device and apps you use.
 
 ### Fallback strategy
 Determines the alternative action if SpeakThat’s audio focus request is ignored.
