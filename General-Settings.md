@@ -4,7 +4,6 @@
 When enabled, Bugdroid wears a Santa hat on SpeakThat's main screen. Happy holidays!
 
 ## Style
-> ⓘ This section will only appear if you are using the Play edition of SpeakThat and you have made a donation of any amount.
 ### Logo Style
 Changes the colour of SpeakThat’s logo on the main screen. The option is revealed after one donation is made, and more options may appear in the list after further donations. This change is strictly cosmetic and does not affect SpeakThat’s behaviour in any way. It just supports development and keeps the app free of adverts for everyone.
 
