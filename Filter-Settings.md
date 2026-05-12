@@ -83,6 +83,9 @@ When enabled, emojis will not be spoken.
 #### Keep emojis if text contains (comma separated)
 Enter a keyword that will override emoji removal. For example, entering the word "reacted" will ensure notifications such as "reacted 👍🏻 to your message" will keep their emojis. Multiple keywords can be set and separated by a single comma. Leave blank to make no exceptions.
 
+### Force lowercase
+Turns uppercase characters into lowercase ones for readouts. This happens right before the text is sent to your text-to-speech engine.
+
 ### Filter empty text
 Don't speak emojis if the notification contains no speakable text (by default, it will just read the rest of your speech format)
 
