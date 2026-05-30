@@ -21,7 +21,7 @@ SpeakThat has three different editions for each of its releases. These editions 
 
 ### Play
 * The Play edition of SpeakThat is functionally identical to the Store edition, the key difference being the method of donating to the project. Donations are entirely optional and SpeakThat will never lock functionality behind a paywall. While the GitHub and Store editions contain external donation links, the Play edition uses Google Play Billing services to remain in compliance with Google’s developer policy which prohibits external payments.
-* As donations-per-user can be counted this way, Play users are also able to change the colour of the SpeakThat logo on its main screen. This is purely cosmetic and makes no difference to the app’s notification-reading behaviour.
+* As donations-per-user can be counted this way, Play users are also able to change the colour of the SpeakThat logo on its main screen using their donations. This is purely cosmetic and makes no difference to the app’s notification-reading behaviour. This feature is based on the number of notifications read for all editions, though users of the Play edition can also donate using Google Play billing which also unlocks badges.
 
 # Acknowledgements
 
