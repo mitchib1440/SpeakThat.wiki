@@ -10,6 +10,8 @@ That said, I have used artificial intelligence to refine my wording in some area
 
 I greatly value the human experience of creation and thus only use AI as assistive tool to bridge gaps in my knowledge, while making sure my usage is both ethical and transparent. 
 
+I started a thread [here](https://github.com/mitchib1440/SpeakThat/discussions/132) with even more details, and I invite you to a civilized discussion about the topic.
+
 ---
 
 # AI-Coded Contributions
