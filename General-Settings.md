@@ -36,12 +36,42 @@ SpeakThat’s service may encounter issues in some situations. This option attem
 SpeakThat can create its own notifications to keep you updated on SpeakThat’s status.
 
 ### Persistent notification
-Display a status in your notification shade. This lets you know that SpeakThat is active and the service is running.
+Display a status in your notification shade. This lets you know that SpeakThat is active and the service is running. This notification features two action buttons.
 
 > ⓘ On some devices, this will be a permanent notification that cannot be dismissed. Due to changes on Android, this may not be the case for your device. Avoid dismissing the notification for optimal results.
 
+#### Pause
+Pressing this button opens a small overlay titled "Pause SpeakThat" and contains three options.
+
+* **Until you turn it back on**
+  * Disables SpeakThat's master switch and will not automatically turn it back on.
+* **For [time]**
+  * Disables SpeakThat's master switch and will re-enable it after a set amount of time has passed.
+  * You can adjust the time using the **+** and **-** controls underneath the three radio buttons. Default is `1h 0m`.
+* **Until [next hour]**
+  * Disables SpeakThat's master switch and will re-enable it at the top of the next hour.
+
+#### Pause Rules
+Pressing this button opens a small overlay titled "Pause Rules" and contains a list of your Conditional Rules and three options.
+
+You will see a list of your currently active Conditional Rules. Any number of these can be selected, and you will then be able to disable your selection either permanently or temporarily.
+
+* **Until you turn it back on**
+  * Disables your selected rules and will not automatically turn them back on.
+* **For [time]**
+  * Disables your selected rules and will re-enable them after a set amount of time has passed.
+  * You can adjust the time using the **+** and **-** controls underneath the three radio buttons. Default is `1h 0m`.
+* **Until [next hour]**
+  * Disables your selected rules and will re-enable them at the top of the next hour.
+
 ### Notification while reading
-Only display a notification while actively reading. The notification will contain the text being read, and will dismiss on its own once speech has stopped.
+Only display a notification while actively reading. The notification will contain the text being read, and will dismiss on its own once speech has stopped. This notification features two action buttons.
+
+#### Shut Up!
+Pressing this cancels the readout immediately.
+
+#### Open SpeakThat!
+Pressing this opens the main SpeakThat UI.
 
 ---
 
