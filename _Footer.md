@@ -1,3 +1,5 @@
+Wiki last updated for SpeakThat! v1.8.4
+
 ---
 ### 💬 Need Help or Found a Bug?
 If you encountered a problem not covered in this guide, or if you have a great idea for a new feature, let me know! 
