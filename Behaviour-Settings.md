@@ -345,14 +345,14 @@ Define how SpeakThat structures its sentences. Choose between set presets, a var
     * The info text and additional details associated with the notification.
     * For example, Message from WhatsApp
   * `{time}`
-    * The current time in the HH:mm format.
+    * The current time in the HH:mm format. 12-hour or 24-hour time formatting is inherited from your system settings.
     * For example, 14:40
   * `{date}`
-    * The current date in the MMM dd format.
-    * For example, Jun 28
+    * The current date displayed as the full month and the day.
+    * For example, June 28
   * `{timestamp}`
     * The full timestamp, typically `{time}` and `{date}` put together.
-    * For example, 14:40 Jun 28
+    * For example, 14:40 June 28
   * `{priority}`
     * The assigned priority level of the notification.
     * For example, High priority
