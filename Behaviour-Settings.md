@@ -169,6 +169,19 @@ Activates the feature. When SpeakThat is reading a notification, pressing both o
 
 ---
 
+## Android Auto
+Change how SpeakThat behaves when connected to a vehicle via Android Auto.
+
+> ⓘ Keep in mind that SpeakThat doesn't have much control over how your vehicle handles audio when connected this way.
+
+### Disable SpeakThat for Android Auto
+Don't read notifications when Android Auto is connected. Android Auto has its own notification reading ability, so enable this if you prefer to use the native feature.
+
+### Disable Bluetooth SCO
+Don't simulate a phone call when reading notifications when connected to Android Auto. This is enabled by default and shouldn't really be touched unless you have a specific use case. Phone call simulations can cause your vehicle to display SpeakThat on its screen, which will cause your existing apps such as navigation or music players to be hidden.
+
+---
+
 ## Custom App Names
 Change the name of apps for readouts. If an app’s name sounds unnatural during readouts, change it to a more speech-friendly name, or correct pronunciation your TTS engine never seems to get right.
 
