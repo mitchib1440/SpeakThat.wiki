@@ -100,6 +100,9 @@ Shows a toast notification when you enable or disable SpeakThat manually from th
 ### Automation intents
 Shows a toast notification when SpeakThat gets enabled or disabled from an external automation app such as Tasker or MacroDroid. See the Conditional Rules page for more information.
 
+### Notification action
+Shows a toast notification when SpeakThat gets enabled or disabled from its persistent notification's action buttons.
+
 ---
 
 ## Auto-Update Settings
