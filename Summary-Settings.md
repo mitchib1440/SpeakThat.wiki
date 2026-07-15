@@ -1,16 +1,17 @@
-These settings control SpeakThat's optional **Summary** feature. This feature will compile all active notifications and read them out to you one by one at a specific time. It uses a full-screen overlay to do this and will require permission to draw over other apps.
+These settings control SpeakThat's optional **Summary** feature. This feature will compile all active notifications and read them out to you one by one at a specific time. It optionally uses a full-screen overlay to do this which will require permission to draw over other apps. Summaries can also be used in an audio-only mode.
 
 > ⓘ This feature was heavily inspired by the implementation by DYNA Logix's notification reader, "Touchless Notifications Pro".
 
 ## Enable Summaries
 The global switch for enabling or disabling Summary readouts.
 
-> ⓘ The master switch will be disabled if the overlay permission is not granted.
-
 ---
 
 ## Overlay Permission
-This is where you can grant the permission for SpeakThat to display over other apps if you have no already granted it. As mentioned, this permission is required for Summaries to work.
+Summaries can use a full-screen UI to display your notifications. This is especially helpful if you dock your phone at night and wish to wake up to a curated summary of your notifications with a visual of each one.
+
+### Visual Mode
+The visual experience for summaries can be enabled or disabled here. This won't be available unless you have granted the permission for SpeakThat to display over other apps if you have not already granted it. This permission is required for visual mode to function.
 
 ---
 
