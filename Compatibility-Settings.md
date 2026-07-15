@@ -114,6 +114,9 @@ Prevents SpeakThat from reading notifications it has already read within the las
 ### Enable notification deduplication
 Activates the check for incoming notifications. Most users don’t need this option, but it acts as a hotfix if you do.
 
+### Include notification timestamps
+Also compare the timestamps when determining if a notification is a duplicate. an identical notification coming in a few seconds later will not be filtered out if this switch is on.
+
 ### Enable dismissal memory
 Occasionally, dismissing a notification can cause it to be read out. This is due to an Android bug where the notification momentarily re-appears as the system flags it as dismissed. This switch activates the memory. Enable this if you find notifications are being read back to you immediately after you dismiss them.
 
