@@ -4,7 +4,6 @@
 🔴 = Required <br>
 🟡 = Optional <br>
 🟢 = Automatic <br>
-🟣 = GitHub release ONLY
 
 ---
 
@@ -53,7 +52,10 @@ Both the **Summaries** and **Clock** features use this permission to schedule ce
 
 
 🟡 **Draw Over Other Apps** <br>
-This will be requested if you enable SpeakThat's **Summaries** feature. This will compile all active notifications and read them out to you, giving you a full-screen notification experience. <br>
+This will be requested if you enable SpeakThat's **Summaries** feature in Visual Mode. This will compile all active notifications and read them out to you, giving you a full-screen notification experience. This permission is not required if you do not use Visual Mode. <br>
+
+🟡 **Install Apps** <br>
+If you downloaded the app directly from its GitHub page, it will include a self-updater. This allows the app to install its own updates. You can still do this yourself if you’d prefer. Note that the self-updater uses the internet permission to check for latest versions, which of course is not the case for the variant downloaded from stores. <br>
 
 
 🟢 **Quick Settings** <br>
@@ -65,11 +67,7 @@ A silent system permission that SpeakThat uses to properly manage the Text-To-Sp
 
 
 🟢 **Internet** <br>
-Currently only used for downloading network voices if you have the “Specific Voice” option in “Voice Settings” set to anything but Default. <br>
-
-
-🟣 **Install Apps** <br>
-If you downloaded the app directly from its GitHub page, it will include a self-updater. This allows the app to install its own updates. You can still do this yourself if you’d prefer. Note that the self-updater uses the internet permission to check for latest versions, which of course is not the case for the variant downloaded from stores. <br>
+Currently only used for downloading network voices if you have the “Specific Voice” option in “Voice Settings” set to anything but Default. Note that this permission is not included or used in the Store edition of SpeakThat.<br>
 
 ---
 
@@ -88,7 +86,7 @@ Below is the technical ledger of every `uses-permission` requested in the app's 
 | `RECEIVE_BOOT_COMPLETED` | Allows `BootReceiver` to restart the background service automatically after device startup. |
 | `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` | Allows the app to request an exemption from Doze/background app killers to ensure reliable readouts. |
 | `WRITE_EXTERNAL_STORAGE` | Legacy (`maxSdkVersion="28"`). Used on Android 9 and below to export configuration/backup files. |
-| `INTERNET` | Used to download network-based TTS voices. |
+| `INTERNET` | Used by the GitHub edition to check for and download updates, and the Play edition to utilise Google Play's billing service. This permission is not included with or used by the Store edition.|
 | `READ_PHONE_STATE` | Required for the `TelephonyManager` to detect ringing/active calls for the "Honour Phone Calls" feature. |
 | `ACCESS_COARSE_LOCATION`<br>`ACCESS_FINE_LOCATION`<br>`ACCESS_BACKGROUND_LOCATION` | Legacy requirement. Required by Android 12 and below to scan for Bluetooth (up to Android 11) and WiFi devices (up to Android 12) for Conditional Rules. Background location is needed to trigger rules while the screen is off. |
 | `BLUETOOTH`<br>`BLUETOOTH_ADMIN` | Legacy requirement. Used on Android 11 and below to scan for and read the state of Bluetooth devices. |
