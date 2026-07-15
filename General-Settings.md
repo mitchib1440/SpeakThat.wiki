@@ -18,6 +18,7 @@ As some devices aggressively kill applications running in the background to save
 Enabling this switch means SpeakThat will start its service when the device boots. This prevents you having to manually open SpeakThat to re-enable it every time you reboot your device.
 
 ### Accessibility permission
+> ⚠ Since v1.8.5, the Google Play edition no longer has the accessibility permission due to a conflict with Google. So this feature is now only relevant to the GitHub and Store editions. 
 Granting the accessibility permission to SpeakThat grants it a higher priority and is less likely to be subject to reliability issues. It also enables the “Press-to-Stop” feature. If you experience problems with SpeakThat failing to read notifications it should be reading, it is recommended to try enabling this permission.
 
 ### Service restart policy
