@@ -22,7 +22,7 @@
 ### 🤖 Automation & Advanced
 * [[Conditional Rules Guide|Conditional-Rules-Guide]]
 * [[External Automation|External-Automation-Guide]]
-* [[Quick Settings Tile Guide|Homescreen-Widget-and-Quick-Settings-Tile-Guide]]
+* [[Homescreen Widget and Quick Settings Tile Guide|Homescreen-Widget-and-Quick-Settings-Tile-Guide]]
 
 ### 🛠️ Troubleshooting & Dev
 * [[SelfTest|SelfTest]]
