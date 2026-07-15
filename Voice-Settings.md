@@ -41,6 +41,27 @@ Enabling the Show advanced voice options switch disables the Language Preset and
 
 > ⓘ The following options will ONLY appear if Show advanced voice options is enabled.
 
+### TTS engine
+Sets the engine SpeakThat uses to read your notifications.
+
+> ⓘ If you are not sure what to select, leave it as System Default.
+
+SpeakThat does not create its own voice. Instead it relies on your device’s text-to-speech (TTS) engine to generate human speech.
+
+SpeakThat was designed for Google’s own text-to-speech engine called “Speech Recognition & Synthesis”, which can be downloaded and/or updated from the Google Play Store. Though most Android devices will have this installed already.
+
+Also worth noting is that some device manufacturers (such as Samsung, Honor, Amazon) substitute Google’s engine with their own. These may have more or fewer options.
+Privacy-focused Android versions (Such as /e/OS, GrapheneOS, LineageOS) use open-source alternatives. You should always select the most modern engine you can to minimise issues.
+
+> ⚠ If SpeakThat doesn’t seem to speak, it may be that you don’t have a text-to-speech engine installed on your device. 
+
+> ⚠ While I try to support as many text-to-speech engines as possible, legacy engines like IvonaTTS are simply too old to keep maintaining compatibility with. You are more than welcome to try them, but I cannot guarantee they will work.
+
+### UI language
+Change the language SpeakThat uses for its user interface. This is the text you read when you have SpeakThat's app open.
+
+> ⓘ As mentioned, SpeakThat only supports a handful of languages. It's a solo project and relies on the contributions from kind volunteers to localise it to other regions. Please be patient if your language isn't listed.
+
 ### TTS language
 This is the text given to the text-to-speech engine along with your notification content to give context and form complete sentences. (Such as “… notified you: ...” or “You received a private notification from … ”)
 
@@ -63,25 +84,6 @@ Most languages include multiple variations, such as English (United States), Eng
   * Streams from the internet, saves storage, but may reduce quality and requires data
 
 If storage space is limited, lower-quality voices are fine. Just expect a small drop in clarity.
-
----
-
-## TTS Engine
-SpeakThat does not create its own voice. Instead it relies on your device’s text-to-speech (TTS) engine to generate human speech.
-
-SpeakThat was designed for Google’s own text-to-speech engine called “Speech Recognition & Synthesis”, which can be downloaded and/or updated from the Google Play Store. Though most Android devices will have this installed already.
-
-Also worth noting is that some device manufacturers (such as Samsung, Honor, Amazon) substitute Google’s engine with their own. These may have more or fewer options.
-Privacy-focused Android versions (Such as /e/OS, GrapheneOS, LineageOS) use open-source alternatives. You should always select the most modern engine you can to minimise issues.
-
-> ⚠ If SpeakThat doesn’t seem to speak, it may be that you don’t have a text-to-speech engine installed on your device. 
-
-> ⚠ While I try to support as many text-to-speech engines as possible, legacy engines like IvonaTTS are simply too old to keep maintaining compatibility with. You are more than welcome to try them, but I cannot guarantee they will work.
-
-### TTS engine
-Sets the engine SpeakThat uses to read your notifications.
-
-> ⓘ If you are not sure what to select, leave it as System Default.
 
 ---
 
