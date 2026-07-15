@@ -1,3 +1,10 @@
+# Homescreen Widget
+SpeakThat's master switch can be operated by a widget on your home screen. The included widget is intentionally small and lightweight so as to not create clutter.
+
+## Adding the Widget
+Most widgets are added by long-pressing an empty space on your home screen, then opening the widgets panel and dropping the widget into your desired location. This process differs between launchers, so check your launcher's user guide if you are unsure.
+
+# Quick Settings Tile
 SpeakThat’s master switch can be operated by a button in your notification shade. This appears just like your quick toggles for WiFi, Bluetooth, or ringer modes, and allows you to enable or disable SpeakThat right from your lockscreen.
 
 ## Open Quick Settings
