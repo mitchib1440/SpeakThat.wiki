@@ -15,7 +15,7 @@ Specifically, this data is used for:
 
 * Bluetooth Device Detection: To allow users to create rules that enable or disable notification reading when connected to specific Bluetooth accessories (e.g., a car head unit or headphones).
 
-Technical Necessity: Under the Android operating system architecture, access to WiFi SSIDs and Bluetooth hardware identifiers is classified as "Location Data." Therefore, SpeakThat requires location permissions to "sense" these nearby devices and networks to trigger your custom rules.
+Technical Necessity: Under the Android operating system architecture, access to WiFi SSIDs and Bluetooth hardware identifiers is classified as Location Data. This is because information about nearby WiFi and Bluetooth devices can theoretically be used to triangulate your location. Therefore, SpeakThat requires location permissions to "sense" these nearby devices and networks to trigger your custom rules. If you do not enable these rules, SpeakThat will not request these permissions. Read more about what permissions SpeakThat requests or requires on the [Permissions](https://github.com/mitchib1440/SpeakThat/wiki/Permissions) page.
 
 All environment detection is performed locally on the device.
 
