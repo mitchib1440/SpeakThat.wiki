@@ -337,7 +337,7 @@ Define how SpeakThat structures its sentences. Choose between set presets, a var
     * For example, I heard you’re using SpeakThat! How’s it going? I’m always right here if you need any help getting set up or if you’re confused by my incredibly wordy expositions nobody asked for! Wow, these bigtext elements can be quite lengthy, can’t they? Are you bored yet? I certainly am!
   * `{subtext}`
     * The text displayed near the app name. This is usually empty.
-    * For example, donkeyswag2
+    * For example, username72
   * `{summary}`
     * The overview that may change when several messages group together.
     * For example, 2 new messages
