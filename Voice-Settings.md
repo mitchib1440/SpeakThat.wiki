@@ -14,9 +14,7 @@ The default is 1.0. You can select a value between 0.1 and 2.0. The higher the n
 ### TTS volume
 Adjusts how loud the text-to-speech will be when spoken. This is a separate control from your phone’s volume buttons and will only affect SpeakThat.
 
-The default is 100%. You can select a value between 0% and 150%. The higher the number, the louder the speech will be.
-
-> ⓘ Volume boosting (any value above 100%) is only supported on some devices and may cause distortion.
+The default is 100%. You can select a value between 0% and 100%. The higher the number, the louder the speech will be.
 
 ## Language & Voice
 Select the language, accent, and voice that will be used by SpeakThat to read notifications.
