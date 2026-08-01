@@ -25,9 +25,6 @@ Sets the channel SpeakThat will use for its speech. This will also determine the
 ### Use speakerphone for Voice Call
 If your Audio stream type is set to Voice Call, an extra switch will be displayed under the options. This enables the use of speakerphone for SpeakThat’s voice, making it much louder.
 
-### Stream volume
-This slider adjusts the volume of the currently selected audio stream, though it’s always worth checking the slider for yourself following the guide mentioned in the Audio Output Settings section. There is no default value for this slider as it simply reflects what your current system volume is set to.
-
 ### Content type
 This tells Android what kind of sound SpeakThat is producing so that the system can handle audio mixing correctly. It is strongly recommended to leave this set to “Speech” unless you have a reason to change it. (For example, some text-to-speech engines refusing to play audio unless they play as Music)
 
