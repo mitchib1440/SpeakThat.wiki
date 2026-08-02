@@ -146,7 +146,7 @@ Turn off the safety timeouts completely. Leave this switch off alone unless you�
 
 > ⚠ If SpeakThat fails to disable the proximity sensor once text-to-speech has finished, the sensor will remain on until the next readout, and your battery life will drop significantly. Only enable this option if you know what you’re doing.
 
----
+
 
 ## Pocket mode
 Normally, SpeakThat prevents readouts from starting if the proximity sensor is covered.
