@@ -69,7 +69,7 @@ This is the text given to the text-to-speech engine along with your notification
 ### Specific voice
 This option lets you choose the exact voice your text-to-speech engine will use. This will include its language, accent, and quality level.
 
-The voices shown here come directly from your TTS engine, not from SpeakThat. Third-party engines may show very few options, or none at all.
+The voices shown here come directly from your TTS engine, not from SpeakThat. Third-party engines may show very few options, or none at all. SpeakThat will only display the voices you have installed on your device.
 
 Android’s default TTS engine usually offers a huge number of voices They are divided by language, accent, and quality.
 
