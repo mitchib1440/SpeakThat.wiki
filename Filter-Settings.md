@@ -89,10 +89,28 @@ Don't speak emojis if the notification contains is empty after emoji removal
 ### Force lowercase
 Turns uppercase characters into lowercase ones for readouts. This happens right before the text is sent to your text-to-speech engine.
 
+### Separate Digits
+Consecutive numerical characters will be spaced out to prevent reading them as a whole number. For example, if a notification contains `12345`, your text-to-speech engine might try to pronounce it as `twelve-thousand-three-hundred-and-forty-five`. Enabling this will force it to pronounce each digit as a separate word. This is useful for phone numbers or non-sensitive codes.
+
+#### Minimum digits
+Defines the lowest number of consecutive digits that can activate the Separate Digits feature. This is set to `5` by default, meaning a number consisting of five or more digits will be separated, but four or below will be left untouched. 
+
+#### Separator
+Sets the character that will be inserted between digits when this feature is used. This is set to `Space` by default, but you can also use a comma (`,`) or a period (`.`) if that works better for your language. Note that both the comma and the period will also have a space placed after them before the following digit to prevent creating accidental decimal numbers.
+
+- Space
+  - Adds a space between digits. For example, `12345` ⟶ `1 2 3 4 5`
+- Comma
+  - Adds a comma followed by a space between digits. For example, `12345` ⟶ `1, 2, 3, 4, 5`
+- Period
+  - Adds a full-stop followed by a space between digits. For example, `12345` ⟶ `1. 2. 3. 4. 5`
+
+> ⚠ Some text-to-speech engines attempt to make sense of this and stitch the numbers back together. This is especially prominent in AI-based engines or poorly trained voice models. It's not uncommon for these models to introduce strange sounds into the speech, which SpeakThat has no control over.
+
 ---
 
 ## URL Handling
-Modify the way URL and other web links are read. This avoids tag spam as many websites flood their web addresses with tracking codes and tags that track your visits or how you found the webpage.
+Modifies the way URL and other web links are read. This avoids tag spam as many websites flood their web addresses with tracking codes and tags that track your visits or how you found the webpage.
 
 * **Read full link**
   * Do not process web links. Read them out fully no matter how long they are.
