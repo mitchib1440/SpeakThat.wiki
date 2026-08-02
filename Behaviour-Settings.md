@@ -110,13 +110,13 @@ Turn off the safety timeouts completely. Leave this switch off alone unless you�
 
 ---
 
-## Wave-to-Stop
+## Wave to Stop
 Stop ongoing readouts by covering the proximity sensor on your device. (Typically right next to the front-facing camera)
 
-### Enable Wave-to-Stop
+### Enable Wave to Stop
 Activates the feature. When SpeakThat is reading a notification, it will begin listening to your device’s proximity sensor. When the threshold is reached, the readout will be aborted.
 
-> ⓘ The following options will ONLY be visible if Enable Wave-to-Stop is enabled.
+> ⓘ The following options will ONLY be visible if Enable Wave to Stop is enabled.
 
 ### Required Waves
 Determine the amount of shakes required to activate the feature.
@@ -157,15 +157,33 @@ Enables Pocket mode, allowing readouts if the sensor was covered before the read
 
 ---
 
-## Press-to-Stop
+## Swipe to Stop
+Stop ongoing readouts by dismissing the notification being read.
+
+> ⓘ This works very well for smartwatches, allowing you to discreetly cancel readouts from your wrist.
+
+### Enable Swipe to Stop
+Activates the feature. When SpeakThat is reading a notification, dismissing it will also cancel the readout.
+
+> ⓘ The following options will only be available if Enable Swipe to Stop is on.
+
+### Keep reading if dismissed from a watch
+Allows you to clear the notification from your smartwatch screen without interrupting the phone's audio readout.
+
+### Stop if the app auto-cancels the notification
+Silences SpeakThat if the app that sent the notification automatically removes it.
+
+---
+
+## Press to Stop
 Stop ongoing readouts by pressing both volume buttons at the same time.
 
-> ⚠ This feature requires the Accessibility permission, found in General Settings.
+> ⚠ This feature requires the Accessibility permission, found in General Settings. As such, will not be available on the Google Play version of SpeakThat.
 
-### Enable Press-to-Stop
+### Enable Press to Stop
 Activates the feature. When SpeakThat is reading a notification, pressing both of your device’s volume buttons at the same time will stop the readout.
 
-> ⓘ Press-to-Stop is typically only active when your device screen is on. Don’t be alarmed if Press-to-Stop seems to be non-functional if you aren’t actively using your phone.
+> ⓘ Press to Stop is typically only active when your device screen is on. Don’t be alarmed if Press-to-Stop seems to be non-functional if you aren’t actively using your phone.
 
 ---
 
