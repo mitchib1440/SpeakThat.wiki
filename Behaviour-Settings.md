@@ -160,18 +160,16 @@ Enables Pocket mode, allowing readouts if the sensor was covered before the read
 ## Swipe to Stop
 Stop ongoing readouts by dismissing the notification being read.
 
-> ⓘ This works very well for smartwatches, allowing you to discreetly cancel readouts from your wrist.
+> ⓘ This feature works very well with smartwatches that support notification mirroring.
 
 ### Enable Swipe to Stop
-Activates the feature. When SpeakThat is reading a notification, dismissing it will also cancel the readout.
-
-> ⓘ The following options will only be available if Enable Swipe to Stop is on.
+Activates the feature. When SpeakThat is reading a notification, dismissing it will stop the readout.
 
 ### Keep reading if dismissed from a watch
-Allows you to clear the notification from your smartwatch screen without interrupting the phone's audio readout.
+Allows the readout to continue if the notification was dismissed from an external device, such as a smartwatch. When enabled, only dismissing the notification from your phone directly will abort readouts.
 
 ### Stop if the app auto-cancels the notification
-Silences SpeakThat if the app that sent the notification automatically removes it.
+When enabled, the readout will be cancelled if the notification is dismissed from the app that sent it.
 
 ---
 
@@ -183,7 +181,7 @@ Stop ongoing readouts by pressing both volume buttons at the same time.
 ### Enable Press to Stop
 Activates the feature. When SpeakThat is reading a notification, pressing both of your device’s volume buttons at the same time will stop the readout.
 
-> ⓘ Press to Stop is typically only active when your device screen is on. Don’t be alarmed if Press-to-Stop seems to be non-functional if you aren’t actively using your phone.
+> ⓘ Press to Stop is typically only active when your device screen is on. Don’t be alarmed if it seems to be non-functional if you aren’t actively using your phone.
 
 ---
 
