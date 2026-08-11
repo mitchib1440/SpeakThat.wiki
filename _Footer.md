@@ -1,4 +1,4 @@
-Wiki last updated for SpeakThat! v1.8.8
+Wiki last updated for SpeakThat! v1.9.0
 
 ---
 ### 💬 Need Help or Found a Bug?
